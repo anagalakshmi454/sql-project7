@@ -1,0 +1,14 @@
+
+
+CREATE VIEW:
+
+CREATE VIEW employee_details AS
+SELECT employee_id, name, department, salary
+FROM employees
+WHERE department = 'Sales';
+
+ABSTRACTON AND SECURITY:
+
+CREATE VIEW restricted_employee_data AS
+SELECT employee_id, name
+FROM employees;
